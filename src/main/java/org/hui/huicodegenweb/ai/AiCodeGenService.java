@@ -21,4 +21,7 @@ public interface AiCodeGenService {
 
     @SystemMessage(fromResource = "prompt/codegen-html-system-prompt.txt")
     Flux<String> generateHtmlCodeStreaming(String userMessage);
+
+    @SystemMessage(fromResource = "prompt/codegen-multi-file-system-prompt.txt")
+    Flux<String> generateMultiFileCodeStreaming(String userMessage);
 }
