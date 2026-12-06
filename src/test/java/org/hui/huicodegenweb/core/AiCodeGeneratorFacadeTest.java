@@ -24,7 +24,7 @@ class AiCodeGeneratorFacadeTest {
 
     @Test
     void generateAndSaveCodeStream() {
-        String prompt = "做个纪念日倒计时网站，不超过 20 行";
+        String prompt = "做个购物清单网站，不超过 20 行";
         // Flux 是惰性的，必须订阅/阻塞到结束，doOnComplete 里的保存逻辑才会执行
         aiCodeGeneratorFacade.generateAndSaveCodeStream(prompt, CodeGenTypeEnum.MULTI_FILE)
                 .blockLast();
